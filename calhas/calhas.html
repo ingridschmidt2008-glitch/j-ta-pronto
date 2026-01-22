@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Já ta pronto!</title>
+
+    <!-- Favicon (ícone da aba do navegador) -->
+    <link rel="icon" type="image/png" href="favicon.png.png">
+    <!-- Troque "favicon.png" pelo caminho da imagem que você escolher -->
+
+    <!-- Fonte profissional do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(to bottom, #0d0d0d, #18252b, #2c3e50);
+            color: #fff;
+        }
+
+        /* Balãozinho */
+        .baloon {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #f5680a;
+            color: #fff;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .baloon img { width: 24px; height: 24px; }
+        .baloon a { display: flex; align-items: center; }
+        .baloon a:hover img { filter: drop-shadow(0 0 5px #25D366); }
+
+        /* Banner */
+        .banner img { width: 100%; height: auto; display: block; }
+
+        /* Conteúdo principal */
+        main { padding: 40px; text-align: center; }
+        main h1 { color: #ffffff; font-weight: 600; }
+
+        /* Serviços */
+        .servicos {
+            background-color: rgba(31,47,54,0.9);
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .servicos h2 {
+            color: #ff6600;
+            margin-bottom: 30px;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .card {
+            background-color: #2c3e50;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #f2863e;
+        }
+        .card h3 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .card p {
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        /* Portfólio */
+        .portfolio {
+            background-color: rgba(31,47,54,0.9);
+            padding: 40px;
+            text-align: center;
+        }
+        .portfolio h2 { color: #ff6600; margin-bottom: 20px; }
+        .galeria {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;
+        }
+        .galeria img {
+            width: 300px; height: 200px; object-fit: cover;
+            border-radius: 10px; border: 2px solid #ff5c04;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #f2863e;
+        }
+
+        /* Contato */
+        .contato {
+            background-color: rgba(31,47,54,0.9);
+            padding: 40px;
+            text-align: center;
+        }
+        .contato h2 { color: #ffffff; margin-bottom: 20px; }
+        .contato p { margin: 5px 0; }
+        .contato input, .contato textarea {
+            width: 80%; padding: 10px; margin: 10px 0;
+            border: none; border-radius: 5px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .contato button {
+            padding: 10px 20px; background-color: #25D366;
+            color: #fff; border: none; border-radius: 5px;
+            cursor: pointer; font-weight: 600;
+        }
+        .contato button:hover { background-color: #1ebe5d; }
+
+        /* Rodapé */
+        footer {
+            background-color: #111; text-align: center;
+            padding: 15px; font-size: 14px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <!-- Balãozinho -->
+    <div class="baloon">
+        <span> Clique aqui para entrar em contato</span>
+        <a href="https://wa.me/5519991758534" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+        </a>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+        <img src="Instalações e manutenção de calhas e rufos..png" alt="Banner de Entrada">
+    </div>
+
+    <!-- Conteúdo -->
+    <main>
+        <h1>Instalação precisa, manutenção confiável!</h1>
+        <p>"Nosso time tem como prioridade a satisfação dos clientes, oferecendo excelência em cada etapa — do orçamento à entrega final.
+             Trabalhamos com dedicação, qualidade e transparência, garantindo soluções duradouras e um atendimento personalizado que supera expectativas."</p>
+    </main>
+
+    <!-- Serviços -->
+    <section class="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Instalação de Calhas</h3>
+                <p>Serviço especializado para garantir o escoamento correto da água e proteger sua residência.</p>
+            </div>
+            <div class="card">
+                <h3>Manutenção Preventiva</h3>
+                <p>Inspeção e reparos regulares para aumentar a durabilidade e evitar problemas futuros.</p>
+            </div>
+            <div class="card">
+                <h3>Instalação de Rufos</h3>
+                <p>Proteção contra infiltrações e acabamento profissional para telhados e paredes.</p>
+            </div>
+            <div class="card">
+                <h3>Orçamentos Personalizados</h3>
+                <p>Atendimento rápido e transparente, com soluções adaptadas às necessidades de cada cliente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section class="portfolio">
+        <h2>Nossos Trabalhos</h2>
+        <div class="galeria">
+            <img src="Break Metal & Parapet Cap - Arizona Composite Metals.jpg" alt="Serviço realizado 1">
+            <img src="Colocação de rufos - Montaplan (1).jpg" alt="Serviço realizado 2">
+            <img src="Fábrica de calhas de alumínio - Montaplan.jpg" alt="Serviço realizado 3">
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato">
+        <h2>Orçamentos via contato</h2>
+        <p>Telefone: (19) 99175-8534</p>
+        <p>E-mail: contato@schmidtservice.com</p>
+
+        <form onsubmit="enviarWhatsApp(); return false;">
+            <input type="text" id="nome" placeholder="Seu nome" required><br>
+            <input type="email" id="email" placeholder="Seu e-mail" required><br>
+            <textarea id="mensagem" rows="5" placeholder="Sua mensagem" required></textarea><br>
+            <button type="submit">Enviar pelo WhatsApp</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        © 2026 Já ta pronto! - Todos os direitos reservados
+    </footer>
+
+    <script>
+        function enviarWhatsApp() {
+            var nome = document.getElementById("nome").value;
+            var email = document.get}
